@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>67 Logo — 3D</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap');
+  :root{ --bg:#0e1116; --txt:#e6edf3; }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; height:100%; background:var(--bg); color:var(--txt);
+    font-family:'Figtree', Arial, sans-serif; }
+  header{ padding:14px 18px; text-align:center; }
+  header h1{ margin:0; font-size:18px; font-weight:700; letter-spacing:.2px; }
+  header p{ margin:4px 0 0; font-size:13px; opacity:.65; }
+  .wrap{ height:calc(100% - 64px); display:flex; flex-direction:column; }
+  model-viewer{ flex:1; width:100%; background:
+    radial-gradient(120% 90% at 50% 0%, #1c2230 0%, #0e1116 70%); }
+</style>
+</head>
+<body>
+<header>
+  <h1>67 Logo</h1>
+  <p>drag to rotate · scroll to zoom · pinch on mobile</p>
+</header>
+<div class="wrap">
+  <model-viewer src="logo.glb" alt="67 logo 3D"
+    camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="24deg"
+    shadow-intensity="0.4" exposure="1.0" environment-image="neutral" tone-mapping="neutral"
+    touch-action="pan-y">
+  </model-viewer>
+</div>
+</body>
+</html>
